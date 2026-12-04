@@ -60,6 +60,20 @@ const fr = {
     directions: 'Itinéraire',
     askAbout: 'Poser une question sur ce service',
   },
+  survey: {
+    title: 'Faisons entendre notre voix !',
+    paragraphs: [
+      'Si vous êtes Haïtien ou Haïtienne et que vous résidez en dehors d’Haïti, que ce soit en République dominicaine, au Chili, au Mexique, au Brésil ou ailleurs dans le monde, et que le manque de documents vous empêche de travailler, de régulariser votre statut migratoire, d’étudier ou de poursuivre vos études universitaires, nous vous invitons à remplir ce formulaire.',
+      'Nous recueillons des informations afin de faire connaître notre réalité aux autorités nationales et internationales et de promouvoir des solutions concrètes pour l’année 2027.',
+      'Avoir accès à nos documents n’est pas un privilège, c’est notre droit !',
+      'Votre participation compte. Remplissez le formulaire et partagez-le. Ensemble, nous pouvons faire la différence !',
+    ],
+    author: 'Lic. Fernando Theodore',
+    credential: 'Master en droits de l’homme',
+    role: 'Consultant en immigration et académique',
+    action: 'Remplir le formulaire',
+    external: '(s’ouvre dans un nouvel onglet)',
+  },
   utility: {
     officeHours: 'Bureau sur rendez-vous · lun–jeu 8 h–20 h · ven 8 h–14 h',
     officeHoursShort: 'Bureau sur rendez-vous',
@@ -489,6 +503,20 @@ const en: Dict = {
     directions: 'Directions',
     askAbout: 'Ask about this service',
   },
+  survey: {
+    title: 'Let’s make our voices heard!',
+    paragraphs: [
+      'If you are Haitian and living outside Haiti, whether in the Dominican Republic, Chile, Mexico, Brazil, or anywhere else in the world, and the lack of documents prevents you from working, regularizing your immigration status, studying, or continuing your university education, we invite you to complete this form.',
+      'We are collecting information to raise awareness of our situation among national and international authorities and promote concrete solutions for 2027.',
+      'Access to our documents is not a privilege; it is our right!',
+      'Your participation matters. Complete the form and share it. Together, we can make a difference!',
+    ],
+    author: 'Fernando Theodore',
+    credential: 'Master’s Degree in Human Rights',
+    role: 'Immigration and Academic Consultant',
+    action: 'Complete the form',
+    external: '(opens in a new tab)',
+  },
   utility: {
     officeHours: 'Office by appointment · Mon–Thu 8am–8pm · Fri 8am–2pm',
     officeHoursShort: 'Office by appointment',
@@ -914,6 +942,20 @@ const es: Dict = {
     allTestimonials: 'Todos los testimonios',
     directions: 'Cómo llegar',
     askAbout: 'Preguntar por este servicio',
+  },
+  survey: {
+    title: '¡Hagamos escuchar nuestra voz!',
+    paragraphs: [
+      'Si usted es haitiano o haitiana y reside fuera de Haití, ya sea en la República Dominicana, Chile, México, Brasil o cualquier otra parte del mundo, y la falta de documentos le impide trabajar, regularizar su estatus migratorio, estudiar o continuar su formación universitaria, le invitamos a completar este formulario.',
+      'Estamos recopilando información para visibilizar nuestra realidad ante las autoridades nacionales e internacionales y promover soluciones concretas para el año 2027.',
+      'Tener acceso a nuestros documentos no es un privilegio, ¡es nuestro derecho!',
+      'Su participación cuenta. Complete el formulario y compártalo. ¡Juntos podemos hacer la diferencia!',
+    ],
+    author: 'Lic. Fernando Theodore',
+    credential: 'Máster en Derechos Humanos',
+    role: 'Consultor migratorio y académico',
+    action: 'Completar el formulario',
+    external: '(se abre en una pestaña nueva)',
   },
   utility: {
     officeHours: 'Oficina con cita previa · lun. a jue., 8:00 a. m. – 8:00 p. m. · vie., 8:00 a. m. – 2:00 p. m.',
