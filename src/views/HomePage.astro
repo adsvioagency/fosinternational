@@ -11,6 +11,7 @@ import VideoCard from '../components/VideoCard.astro';
 import OfficeInfo from '../components/OfficeInfo.astro';
 import Flag from '../components/Flag.astro';
 import Scripture from '../components/Scripture.astro';
+import SurveySection from '../components/SurveySection.astro';
 import portrait from '../assets/photos/fernando-portrait-blue.jpg';
 import officePortrait from '../assets/photos/fernando-portrait-office.jpg';
 import { business } from '../config/business';
@@ -130,6 +131,8 @@ const reassuranceIcons = { message: 'message', list: 'list', languages: 'languag
       </div>
     </div>
   </section>
+
+  <SurveySection lang={lang} />
 
   <section class="assure" aria-labelledby="assure-title">
     <div class="container">

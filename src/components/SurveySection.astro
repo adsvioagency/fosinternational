@@ -1,0 +1,90 @@
+---
+import Icon from './Icon.astro';
+import type { Lang } from '../content/types';
+import { t } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const copy = t(lang).survey;
+const formUrl = 'https://forms.gle/fKCJpGoy2Qe5zBb26';
+---
+
+<section class="section section--navy on-dark survey" aria-labelledby="survey-title">
+  <div class="container survey__content">
+    <p class="eyebrow">{copy.title}</p>
+    <h2 id="survey-title">{copy.title}</h2>
+    <div class="survey__message">
+      {copy.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+    <div class="survey__footer">
+      <div class="survey__author">
+        <strong>{copy.author}</strong>
+        <span>{copy.credential}</span>
+        <span>{copy.role}</span>
+      </div>
+      <a class="btn btn--light" href={formUrl} target="_blank" rel="noopener noreferrer">
+        {copy.action}
+        <Icon name="arrowUpRight" size={18} />
+        <span class="visually-hidden">{copy.external}</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .survey__content {
+    max-width: 58rem;
+  }
+
+  .survey h2 {
+    max-width: 48rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .survey__message {
+    max-width: 52rem;
+    color: #d4e0ee;
+    font-size: var(--step-1);
+    line-height: 1.65;
+  }
+
+  .survey__message p + p {
+    margin-top: 1rem;
+  }
+
+  .survey__message p:nth-child(3) {
+    color: var(--white);
+    font-weight: 700;
+  }
+
+  .survey__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgb(255 255 255 / 0.18);
+  }
+
+  .survey__author {
+    display: grid;
+    color: #c4d3e4;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .survey__author strong {
+    color: var(--white);
+    font-family: var(--font-display);
+    font-size: 1rem;
+  }
+
+  .survey .btn {
+    min-height: 48px;
+  }
+</style>
